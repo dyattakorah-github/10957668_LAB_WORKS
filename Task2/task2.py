@@ -56,4 +56,4 @@ def task2_color_space_histogram(image_path):
     plt.show()
 
 if __name__ == "__main__":
-    task2_color_space_histogram("photo.jpg")
+    task2_color_space_histogram("../photo.jpeg")

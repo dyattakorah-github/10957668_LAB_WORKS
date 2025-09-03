@@ -33,4 +33,4 @@ def task1_image_grayscale(image_path):
     print("Grayscale image saved as photo_gray.jpg")
 
 if __name__ == "__main__":
-    task1_image_grayscale("photo.jpg")
+    task1_image_grayscale("../photo.jpeg")
